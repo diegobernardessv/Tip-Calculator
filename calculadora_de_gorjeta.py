@@ -1,4 +1,4 @@
-def calculadora_de_gorjeta():
+def tip_calculator():
     print(''' _____________________
 |  _________________  |
 | | JO  3.141592654 | |
@@ -23,16 +23,17 @@ def calculadora_de_gorjeta():
     
     print(" ")
     
-    print("Seja bem vindo a calculadora de gorjeta!")
+    print("Welcome to the tip calculator!")
     print(" ")
     
-    conta = float(input("Qual foi o valor total da conta? R$ "))
-    total_pessoas = int(input("Quantas pessoas vão dividir a conta? "))
-    gorjeta = int(input("Qual a porcentagem da gorjeta? 10, 12 ou 15(%)? "))
+    bill = float(input("What was the total bill? $"))
+    people = int(input("How many people to split the bill? "))
+    tip = int(input("What percentage tip would you like to give? 10, 12, or 15? "))
     
-    valor_total = gorjeta / 100 * conta + conta
-    valor_por_pessoa = valor_total / total_pessoas
+    total_bill = tip / 100 * bill + bill
+    bill_per_person = total_bill / people
     
-    print(f"Cada pessoa deve pagar: R${valor_por_pessoa:.2f}")
+    print(f"Each person should pay: ${bill_per_person:.2f}")
     
-calculadora_de_gorjeta()
+if __name__ == "__main__":
+    tip_calculator()
